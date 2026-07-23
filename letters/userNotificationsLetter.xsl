@@ -148,7 +148,7 @@
 								<xsl:when test="notification_data/notification_type = 'SCC_SEMESTER_RETURNS'">
 									<tr>
 										<td>
-											<p>We are contacting you because you currently have a Chromebook or other laptop checked out from the SCC Library for the full summer session. We hope that this equipment has been helpful to you in your studies.</p>
+											<p>We are contacting you because you currently have a Chromebook, laptop, or other technology item checked out from the SCC Library for the full summer session. We hope that this equipment has been helpful to you in your studies.</p>
 
 											<p>Please be aware that all items are due back to the library by the end of the spring semester: Wednesday, August 5 at 6:00 pm. For details on returning items, <a href="https://answers.library.losrios.edu/scc/faq/316527">see our FAQ</a>.</p>
 
