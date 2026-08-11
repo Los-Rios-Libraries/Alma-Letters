@@ -107,14 +107,14 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 										<xsl:variable name="currentDate" select="concat($CYEAEC,$CMONEC,$CDAYEC)" />
 										<xsl:variable name="expireddate" select="concat($EYEAEC,$EMONEC,$EDAYEC)" />
 										<xsl:if test="$currentDate &lt; $expireddate">
-											<p>To see what materials you still have on loan, please <a href="https://library.losrios.edu/my-account">view your library account</a> or contact your library:</p>
+											<p>To see more information about materials you need to return, please <a href="https://library.losrios.edu/my-account">view your library account</a> or contact your library:</p>
 										</xsl:if>
 										<xsl:if test="$currentDate &gt; $expireddate">
-											<p>To find out details about what needs to be returned, please call the library&apos;s circulation desk:</p>
+											<p>To find out more details about the materials you need to return, please call the Library&apos;s circulation desk:</p>
 										</xsl:if>
 									</xsl:when>
 									<xsl:otherwise>
-										<p>To see what materials you still have on loan, please <a href="https://library.losrios.edu/my-account">view your library account</a> or contact your library:</p>
+										<p>To see more information about materials you need to return, please <a href="https://library.losrios.edu/my-account">view your library account</a> or contact your library:</p>
 									</xsl:otherwise>
 								</xsl:choose>
 							</xsl:if>
