@@ -43,15 +43,33 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 				<table align="center" cellpadding="0" class="listing" style="width:600px; text-align:left; background-color:#fff; padding:0; font-size:100%;">
 				
 					<tr>
-						<th style="padding-left:15px;">@@fee_type@@</th>
+						<th style="padding-left:15px;">Title</th>
+						<th>Barcode</th>
+						<th >@@fee_type@@</th>
 						<th>@@fee_amount@@</th>
 					</tr>
 					<xsl:for-each select="notification_data/fines_fees_list/user_fines_fees">
-					<tr>
-						<td style="padding-left:15px;"><xsl:value-of select="fine_fee_type_display"/></td>
-					</tr>
+						<tr>
+							<td style="padding-left:15px;">
+								<xsl:choose>
+									<xsl:when test="string-length(item_title) &gt; 110">
+										<xsl:value-of select="substring(item_title,0,100)" />
+										<xsl:text>...</xsl:text>
+									</xsl:when>
+									<xsl:otherwise>
+										<xsl:value-of select="item_title"/>
+									</xsl:otherwise>
+								</xsl:choose>	
+							</td>
+							<td>
+								<xsl:value-of select="item_barcode"/>
+							</td>
+							<td>
+								<xsl:value-of select="fine_fee_type_display"/>
+							</td>
 							<td>&#x24;<xsl:value-of select="fine_fee_ammount/normalized_sum"/>
 							</td>
+						</tr>
 					</xsl:for-each>
 
 				</table>
