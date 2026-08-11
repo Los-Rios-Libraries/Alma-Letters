@@ -40,8 +40,8 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 				<table align="center" cellpadding="0" class="listing" style="width:600px;text-align:left;background-color:#fff;padding:0;font-size:100%">
 				
 
-				<table align="center" cellpadding="0" class="listing" style="width:600px; text-align:left; background-color:#fff; padding:0; font-size:100%;">
-				
+				<table align="center" cellpadding="0" class="listing" style="width:600px; text-align:left; background-color:#fff; padding:0; font-size:80%;">
+
 					<tr>
 						<th style="padding-left:15px;">Title</th>
 						<th>Barcode</th>
