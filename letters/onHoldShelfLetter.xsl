@@ -46,7 +46,11 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 											</xsl:when>
 											<xsl:when test="/notification_data/request/delivery_address = 'SCC Lockers'">
 												Your library item is awaiting an available locker
-											</xsl:when>
+										</xsl:when>
+										<!-- Used during recess only -->
+											<!-- <xsl:when test="/notification_data/request/delivery_address = 'Sacramento City College Library'">
+											About your library request
+										</xsl:when>  -->
 										
 											<xsl:otherwise>
 												<xsl:value-of select="letter_name" />
@@ -74,7 +78,11 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 									</xsl:when>
 									<xsl:when test="$pickupLocation = 'SCC Lockers'">
 										has been set aside for you and will be placed in a locker when one becomes available.
-									</xsl:when>
+										</xsl:when>
+										<!-- Used during recess only -->
+										<!-- <xsl:when test="$pickupLocation = 'Sacramento City College Library'">
+											has been set aside for you. <p><strong>The Library is currently closed for the winter recess.</strong> You cannot pick up your items until we reopen for the spring semester on January 16.</p>
+										</xsl:when> -->
 									<xsl:otherwise>
 										is now available for pickup from the <!--<xsl:value-of select="notification_data/request/assigned_unit_name"/>-->
 										<xsl:value-of select="$pickupLocation" />.
@@ -257,7 +265,3 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 
 
 </xsl:stylesheet>
-
-
-
-
