@@ -148,13 +148,13 @@
 								<xsl:when test="notification_data/notification_type = 'SCC_SEMESTER_RETURNS'">
 									<tr>
 										<td>
-											<p>We are contacting you because you currently have a Chromebook, laptop, or other technology item checked out from the SCC Library for the fall term. We hope that this equipment has been helpful to you in your studies.</p>
+											<p>We are contacting you because you currently have a Chromebook, laptop, or other technology item checked out from the SCC Library for the fall semester. We hope that this equipment has been helpful to you in your studies.</p>
 
-											<p>Please be aware that all items are due back to the library by the end of the spring semester: Thursday, December 17 at 8:00 pm. For details on returning items, <a href="https://answers.library.losrios.edu/scc/faq/316527">see our FAQ</a>.</p>
+											<p>Please be aware that all items are due back to the library by the end of the fall semester: Thursday, December 17 at 8:00 pm. For details on returning items, <a href="https://answers.library.losrios.edu/scc/faq/316527">see our FAQ</a>.</p>
 
 											<p>If you are enrolled in spring 2027 courses and would like to continue using the equipment, and your library account is in good standing with no overdue materials, you may request that your loan be extended.</p>
 											
-											<p>To request an extension of your loan, please call the Circulation Desk at (916) 558-2301. Staff will look up your account and verify that you are fully enrolled in at least one spring term class before extending the loan.</p>
+											<p>To request an extension of your loan, please call the Circulation Desk at (916) 558-2301 during <a href="https://scc.losrios.edu/student-resources/library/library-daily-hours">open hours</a>. Staff will look up your account and verify that you are fully enrolled in at least one spring term class before extending the loan.</p>
 											<p><strong>This offer to extend your loan is only available for a limited period.</strong> Do not wait to make your request!</p>
 											<p><strong>Items that are not returned by a certain point will generate a Lost Item Replacement Fee in eServices.</strong> Avoid hassles by returning your items or extending your loan!</p>
 
