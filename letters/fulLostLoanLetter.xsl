@@ -25,7 +25,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 				<xsl:call-template name="toWhomIsConcerned" /> <!-- mailReason.xsl -->
 
 
-				<table cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background:#fff;">
+				<table role="presentation" cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background:#fff;">
 				<tr>
 				<td style="padding-left:15px;">
 					<p>@@inform_you_item_below@@ @@decalred_as_lost@@.</p>
@@ -33,10 +33,10 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 				</tr>
 				</table>
 
-				<table class="listing" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; table-layout:fixed; word-wrap:break-word;">
+				<table role="presentation" class="listing" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; table-layout:fixed; word-wrap:break-word;">
 				
 				<xsl:for-each select="notification_data">
-				<table cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; table-layout:fixed; word-wrap:break-word;">
+				<table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; table-layout:fixed; word-wrap:break-word;">
 					<tr>
 						<td>
 							<ul style="list-style-type:none;">
@@ -84,7 +84,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 					</xsl:for-each>
 
 				</table>
-				<table cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background:#fff;">
+				<table role="presentation" cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background:#fff;">
 					<tr>
 						<td style="padding:15px;">
 							@@additional_info_1@@

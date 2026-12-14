@@ -26,7 +26,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 
         <div class="messageArea">
           <div class="messageBody">
-			<table cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background:#fff;">
+			<table role="presentation" cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background:#fff;">
               <tr>
               	<td>
 					<p>@@message@@</p>

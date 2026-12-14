@@ -28,7 +28,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
         <div class="messageArea">
           <div class="messageBody">
 
-			<table cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px; table-layout:fixed;">
+			<table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px; table-layout:fixed;">
 
 			  <xsl:if test="notification_data/item_loans/item_loan or notification_data/overdue_item_loans/item_loan">
 
@@ -210,7 +210,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
                     <xsl:call-template name="lrGoToAccount" />
                 	</xsl:when>
                   <xsl:otherwise>
-                    <table cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;" role="presentation">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;" role="presentation">
                       <tr>
                         <td>
                           <p><em>To discuss your loans further, please contact your library.</em></p>

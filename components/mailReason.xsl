@@ -6,7 +6,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 
 
 <xsl:template name="toWhomIsConcerned">
-<table cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background-color:#fff; padding:0 8px 0 8px;" >
+<table role="presentation" cellspacing="0" cellpadding="5" border="0" align="center" width="600" style="width:600px; background-color:#fff; padding:0 8px 0 8px;" >
 	<tr>
 		<td>
 			<xsl:for-each select="notification_data">

@@ -5,7 +5,7 @@
 
 
 	<xsl:template name="head">
-		<table cellspacing="0" cellpadding="5" border="0" align="center">
+		<table role="presentation" cellspacing="0" cellpadding="5" border="0" align="center">
 			<xsl:attribute name="style">
 				<xsl:call-template name="headerTableStyleCss" />
 				<!-- style.xsl -->

@@ -29,7 +29,7 @@
 			<xsl:call-template name="toWhomIsConcerned" />
 			<!-- mailReason.xsl -->
 
-			<table cellspacing="0" cellpadding="5" border="0" width="600" style="width:600px; background:#fff; padding:0 8px 0 8px;" align="center">
+			<table role="presentation" cellspacing="0" cellpadding="5" border="0" width="600" style="width:600px; background:#fff; padding:0 8px 0 8px;" align="center">
 				<tr>
 					<td>
 						The following

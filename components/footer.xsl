@@ -9,7 +9,7 @@
 
 	<xsl:template name="lrGoToAlma">
 		<!-- used in body of staff letters -->
-		<table cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;">
+		<table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;">
 			<tr>
 				<td>
 					<table align="center" cellpadding="0" style="width:auto !important;">
@@ -27,7 +27,7 @@
 
 	<xsl:template name="lrGoToAccount">
 		<!-- used in body of patron letters -->
-		<table cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;">
+		<table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;">
 			<tr>
 				<td style="padding-bottom:1em;">For more details about your library activity, please visit your library account.
 				</td>
@@ -48,7 +48,7 @@
 	</xsl:template>
 
 	<xsl:template name="lrPatronFooter">
-		<table cellspacing="5" cellpadding="0" border="0" align="center" width="600">
+		<table role="presentation" cellspacing="5" cellpadding="0" border="0" align="center" width="600">
 			<xsl:attribute name="style">
 				<xsl:call-template name="footerTableStyleCss" />
 				<!-- style.xsl -->
@@ -77,7 +77,7 @@
 	</xsl:template>
 
 	<xsl:template name="lrStaffFooter">
-		<table cellspacing="0" cellpadding="0" border="0" align="center" width="600" >
+		<table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" >
 			<xsl:attribute name="style">
 				<xsl:call-template name="footerTableStyleCss" />
 				<!-- style.xsl -->

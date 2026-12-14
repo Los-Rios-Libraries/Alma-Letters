@@ -23,7 +23,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 					<xsl:call-template name="head" /> <!-- header.xsl -->
 					<xsl:call-template name="toWhomIsConcerned" />
             		
-					<table cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;">
+					<table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="600" style="width:600px; background:#fff; padding: 12px 0 12px 15px;">
 						<tr><td>@@jobCompletion@@</td></tr>
 						
 						<xsl:if test="/notification_data/report_type  !=''">
